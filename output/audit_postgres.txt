@@ -1,0 +1,7 @@
+       name        | country | status  | attempts 
+-------------------+---------+---------+----------
+ asha traders      | IN      | clear   |        2
+ Blocked Exports   | AE      | flagged |        2
+ Northwind Test Co | GB      | clear   |        2
+(3 rows)
+
